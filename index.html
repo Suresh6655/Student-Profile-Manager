@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile Card Manager</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Link to External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Header Section -->
+    <header class="header">
+      <h1>Student Profile Manager</h1>
+      <p>Explore registered student profiles and their technical skills</p>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+      <div class="top-bar">
+        <h2>Registered Students</h2>
+        <span id="student-count" class="student-count-badge">0 Students</span>
+      </div>
+
+      <!-- Container where cards will be rendered dynamically -->
+      <div id="student-grid" class="grid-container"></div>
+    </main>
+  </div>
+
+  <!-- Link to External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
